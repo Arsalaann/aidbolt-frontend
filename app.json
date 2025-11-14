@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Beno",
-    "slug": "Beno",
+    "name": "AidBolt",
+    "slug": "aidbolt",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -9,21 +9,32 @@
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "resizeMode": "cover",
+      "backgroundColor": "#7e3dff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.aidbolt"
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#f4f3ff"
       },
-      "edgeToEdgeEnabled": true
+      "googleServicesFile": "./android/google-services.json",
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.aidbolt"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5399d6e3-076d-439a-a3ba-20d9c2de4f8d"
+      }
     }
   }
 }
