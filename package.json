@@ -49,5 +49,8 @@
     "@react-native-community/cli": "latest",
     "@react-native/metro-config": "latest"
   },
+  "overrides": {
+    "expo-firebase-core": "6.0.0"
+  },
   "private": true
 }
